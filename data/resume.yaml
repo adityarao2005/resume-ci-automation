@@ -27,11 +27,11 @@ experiences:
     end_date: Aug 2026
     location: Markham, ON
     details:
-      - Rearchitected patch publishing into Java services with Kafka workers, cutting publishing from half a day to ~10 minutes.
-      - Built an AI agent diagnosing build failures against logs and source code, saving ~4 hours per failure.
+      - Rearchitected patch publishing into Java services with Kafka workers, cutting publishing from **half a day to ~10 minutes**.
+      - Built an AI agent diagnosing build failures against logs and source code, **saving ~4 hours per failure**.
       - Rebuilt customer-issue tracking, preventing synchronization bugs, separating support ticket data from approval requests.
       - Added versionless installation to Liberty’s installUtility and rewrote WebSphere installation tests in JUnit.
-      - Replaced spreadsheets with work-allocation tracking for 400+ staff, saving ~60 minutes per person weekly.
+      - Replaced spreadsheets with work-allocation tracking for **400+ staff, saving ~60 minutes per person weekly.**
       - Delivered 27 merged OpenLiberty PRs and 100+ merged internal PRs across WebSphere and developer tooling.
     skills:
       - Docker
@@ -58,7 +58,7 @@ experiences:
     end_date: Dec 2026
     location: Hamilton, ON
     details:
-      - Led digital systems labs for 50+ students, graded prelabs and demos, and supported Verilog design and FPGA debugging.
+      - Led digital systems labs for **50+ students**, graded prelabs and demos, and supported Verilog design and FPGA debugging.
       - Validated and improved lab guides covering embedded C on NIOS II for DRAM read/write testing on DE1-SoC FPGAs.
     skills:
       - Verilog
