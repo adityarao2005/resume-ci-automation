@@ -13,13 +13,10 @@ education:
     end_date: Apr 2028 (Expected)
     gpa: "**3.99/4.00 CGPA** - Dean's Honour List"
     courses:
-      - Data Structures and Algorithms
-      - Concurrent Systems Design
-      - Software Requirements
+      - Data Structures & Algorithms
+      - Concurrent Systems
       - Large System Design
       - Computer Architecture
-      - Software Testing
-      - Databases
 experiences:
   - title: Software Developer Intern, WebSphere Application Server
     company: IBM
@@ -27,12 +24,13 @@ experiences:
     end_date: Aug 2026
     location: Markham, ON
     details:
-      - Rearchitected patch publishing into Java services with Kafka workers, cutting publishing from **4 hrs to ~10 mins**.
-      - Built an AI agent diagnosing build failures against logs and source code, **saving ~4 hours per failure**.
-      - Rebuilt customer-issue tracking, preventing synchronization bugs, separating support ticket data from approval requests.
-      - Added versionless installation to Liberty’s installUtility and rewrote WebSphere installation tests in JUnit.
-      - Replaced spreadsheets with work-allocation tracking for **400+ staff, saving ~60 minutes per person weekly.**
-      - Delivered 27 merged OpenLiberty PRs and 100+ merged internal PRs across WebSphere and developer tooling.
+      - Rearchitected legacy patch publishing from WAS 9/DB2 into **Jakarta EE 11** & **MicroProfile** microservices with **Kafka** worker nodes, **PostgreSQL**, and **React/Docker**, cutting publish time from **1 full day to <10 mins**.
+      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, **PostgreSQL**, **Docker**) orchestrating multi-agent workers to analyze build logs and source code, **saving ~4 hrs per failure**.
+      - Migrated a 20-year **Rails/MySQL** ticketing monolith in **3 weeks to GA** into **Spring Boot 4**, **Next.js**, **PostgreSQL**, and **OIDC** (**Docker**) with E2E tests for **400+ devs**, eliminating sync bugs for a **Salesforce** support-platform rollout.
+      - Optimized core **SQL** queries in a localization-pipeline service, cutting latency from **10 mins to <5s**; modernized to **Jakarta EE**, **Next.js**, and **Docker**, automated VCS change-upload workflows, and **trained a 7-person** handoff team.
+      - Built a **Quarkus (GraalVM native)**, **Next.js**, and **PostgreSQL** workload-allocation dashboard with OIDC and scheduled org sync for **400+ devs**, replacing spreadsheets and **saving managers ~1 hr/week**.
+      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs**: built versionless installUtility support, rewrote install integration tests in **JUnit**, and uncovered **Jakarta EE 11 Security** & **z/OS IPv4/IPv6** defects."
+      - Automated cross-platform (**Linux/Windows**) WebSphere GUI regression tests (**saving 24 hrs/release**) and modernized engineering reporting (**Maven, Thymeleaf, JAXB, Jakarta EE**), retiring 4 legacy reports.
     skills:
       - Docker
       - Java
@@ -95,9 +93,9 @@ projects:
     links:
       github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
     details:
-      - Built an open-source platform deploying AI agents in sandboxed **Docker** environments, using a **Go** daemon (**40 MB RSS**) for isolated execution and a **TypeScript/Bun** service for model orchestration and tool routing.
-      - Engineered pluggable **event routing** across Redis, RabbitMQ, and Kafka, and a custom **MCP-over-RPC transport** tunneling tool servers inside remote Docker containers.
-      - Built a React 19 web UI and Go terminal TUI with OAuth2 (confidential + PKCE), declarative tool ACLs, and human-in-the-loop approval gates.
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
+      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
     skills:
       - Go
       - TypeScript
@@ -110,7 +108,7 @@ projects:
     links:
       github: https://github.com/adityarao2005/WebCraft
     details:
-      - Authored an asynchronous runtime in **C++23** featuring asynchronous timers, task scheduling, and high-performance file and socket (TCP and UDP) I/O modules.
+      - Authored a **C++23** async runtime with timers, task scheduling, and high-performance file/socket (**TCP/UDP**) I/O.
       - Sustained **160K req/s** on synthetic **wrk** HTTP benchmarks via an **io_uring** event loop on Linux.
       - Automated CI using **gtest (130+ tests)**, **GitHub Actions CI/CD** (Linux, Windows, macOS).
     skills:
@@ -118,7 +116,7 @@ projects:
       - CMake
       - Vcpkg
       - Asynchronous Programming
-      - Github Actions
+      - GitHub Actions
 extra_curriculars:
   - position: Sys-Admin and Fullstack Developer Executive
     organization: IEEE McMaster Student Branch
@@ -126,8 +124,7 @@ extra_curriculars:
     end_date: Present
     location: Hamilton, ON
     details:
-      - Set up an **RPi 3B+ cluster** handling up to 100 concurrent clients with **<50ms response latency**.
-      - Provisioned **CI/CD pipelines** to build and deploy container images to a **Kubernetes cluster**.
+      - Built an **RPi 3B+ Kubernetes cluster** with **CI/CD pipelines** handling 100 concurrent clients (**<50ms latency**).
       - Developed the IEEE branch website using Next.js with GitHub Projects/Issues as an admin CMS.
 skills:
   languages:
@@ -148,16 +145,19 @@ skills:
     - Hibernate
     - Express
     - Next.js
+    - React
     - FastAPI
     - Flask
+    - gRPC
   tools:
     - AWS
     - GCP
+    - Linux
     - Git
+    - GitHub Actions
     - Docker
     - Kafka
     - OpenShift
     - Kubernetes
     - Redis
     - PostgreSQL
-    - Infinispan

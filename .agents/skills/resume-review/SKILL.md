@@ -54,7 +54,7 @@ Simulate opening the PDF in a web browser (Chrome/Edge/Firefox PDF viewer) or st
 
 Assess:
 - **First 7-Second Scan**: Does the visual hierarchy immediately draw the eye to the strongest achievements (top companies, high GPA, stand-out metrics)?
-- **Whitespace & Density**: Is the layout balanced? Does it cleanly fill exactly one page without underfilling or spilling onto page 2?
+- **Whitespace & Density**: Is the layout balanced? Does it cleanly fill exactly one page without underfilling or spilling onto page 2? Verify `pdfinfo out/resume.pdf | grep Pages` reports `1`, and render a PNG preview (`pdftoppm -png -r 150 out/resume.pdf ...`) when iterating on layout to catch 1–3 word orphan line wraps.
 - **Clickable Links & Interactivity**:
   - Verify every hyperlink configured in [resume.yaml](file:///home/aditya/projects/resume-ci-automation/data/resume.yaml) and rendered via [resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2):
     - Email (`mailto:`)
@@ -73,7 +73,7 @@ Evaluate the resume content targeting **Software Engineering Internship / Co-op*
 | Category | Max Score | Assessment Criteria |
 | :--- | :---: | :--- |
 | **Impact & Results** | 40 | Quantified outcomes, measurable metrics (latency, throughput, users, hours saved), scope of shipped systems. Vague bullets score low. |
-| **Clarity & Conciseness** | 20 | Action-verb quality, strong bullet structure (Action + Context + Impact), readability, scannability under rapid recruiter review. |
+| **Clarity & Conciseness** | 20 | Action-verb quality, strong bullet structure (Action + Context + Impact), readability, scannability under rapid recruiter review. Flag company-internal jargon/acronyms (e.g., internal VCS/test/support codes) and translate them into universal engineering terms; bold quantified metrics and 1–2 primary architectural anchors per bullet rather than every technology keyword. |
 | **Technical Relevance** | 20 | Alignment with modern SWE expectations at major tech companies (systems programming, cloud-native tech, modern stacks, testing, CI/CD). |
 | **Leadership & Initiative** | 20 | Open-source contributions, student leadership, TA/mentorship, independent engineering initiatives, ownership beyond routine tasks. |
 
