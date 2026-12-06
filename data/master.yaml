@@ -155,6 +155,68 @@ projects:
       - Keras
       - Scikit-Learn
       - Pandas
+  - title: Enterprise Calendar App
+    start_date: May 2023
+    end_date: Jun 2023
+    links:
+      github: https://github.com/adityarao2005/EnterpriseCalendarApp
+    details:
+      - Developed a calendar application with Java enabling users to create and manage events and sub-tasks.
+      - Integrated Google Classroom API to sync with classroom assignments, offering seamless event management.
+      - Developed a reminder system that notifies users of upcoming events and deadlines.
+      - Designed a Pomodoro timer feature to boost productivity by breaking tasks into focused work intervals.
+    skills:
+      - Java
+      - Google Classroom API
+  - title: Demographic Data Visualizer
+    start_date: Apr 2023
+    end_date: May 2023
+    links:
+      github: https://github.com/adityarao2005/DemographicDataVisualizer
+    details:
+      - Built a data-driven application visualizing key demographic statistics, including birth and death rates, education, and employment data.
+      - Leveraged Ontario Open Data records and CSV processing techniques to analyze large demographic datasets.
+      - Created an interactive Java Swing interface with graphical charts to explore demographic trends.
+    skills:
+      - Java
+      - Java Swing
+  - title: TTR Canada
+    start_date: Mar 2023
+    end_date: Apr 2023
+    links:
+      github: https://github.com/adityarao2005/TTRCanada
+    details:
+      - Developed a virtual multiplayer version of Ticket to Ride set on a Canadian map.
+      - Implemented AI bots leveraging graph algorithms (Minimum Spanning Tree, Dijkstra's algorithm, and Pruning) for route planning and resource management.
+      - Designed an interactive Java Swing UI replicating the board game experience.
+    skills:
+      - Java
+      - Java Swing
+      - Graph Algorithms
+  - title: E-commerce App
+    start_date: Aug 2021
+    end_date: Dec 2021
+    links:
+      github: https://github.com/adityarao2005/SampleEcommmerceApp
+    details:
+      - Designed and implemented an e-commerce platform enabling product browsing, shopping carts, and secure checkout.
+      - Utilized Java Spring and Hibernate for backend services, transactional integrity, and MySQL persistence for inventory, accounts, and orders.
+    skills:
+      - Java
+      - Spring
+      - Hibernate
+      - MySQL
+  - title: SFML Game Engine
+    start_date: Apr 2021
+    end_date: Aug 2021
+    links:
+      github: https://github.com/adityarao2005/GameEngine_AR
+    details:
+      - Designed and developed a 2D game engine in C++ and SFML with reusable physics, rendering, and event-handling components.
+      - Built a sharpshooter game on top of the engine demonstrating real-time gameplay mechanics.
+    skills:
+      - C++
+      - SFML
 extra_curriculars:
   - position: Sys-Admin and Fullstack Developer Executive
     organization: IEEE McMaster Student Branch
@@ -164,6 +226,14 @@ extra_curriculars:
     details:
       - Built an **RPi 3B+ Kubernetes cluster** with **CI/CD pipelines** handling 100 concurrent clients (**<50ms latency**).
       - Developed the IEEE branch website using Next.js with GitHub Projects/Issues as an admin CMS.
+  - position: Software Developer
+    organization: FIRST Robotics Team 9113
+    start_date: Jan 2023
+    end_date: May 2023
+    location: ""
+    details:
+      - Designed and programmed a competition robot in Java and WPILib to pick up and place cones and cubes into designated drop zones.
+      - Implemented autonomous ramp-balancing using a gyroscope, winning the **Rookie All-Star Award** and **Rookie Inspiration Award** at Western University.
 skills:
   languages:
     - Java

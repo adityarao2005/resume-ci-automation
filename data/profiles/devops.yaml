@@ -65,6 +65,16 @@ projects:
       - CMake
       - Vcpkg
 
+extra_curriculars:
+  - position: Sys-Admin and Fullstack Developer Executive
+    organization: IEEE McMaster Student Branch
+    start_date: Nov 2024
+    end_date: Present
+    location: Hamilton, ON
+    details:
+      - Built an **RPi 3B+ Kubernetes cluster** with **CI/CD pipelines** handling 100 concurrent clients (**<50ms latency**).
+      - Developed the IEEE branch website using Next.js with GitHub Projects/Issues as an admin CMS.
+
 skills:
   tools:
     - Docker
