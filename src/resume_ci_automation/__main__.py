@@ -15,14 +15,11 @@ else:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Compile resume YAML/profiles into PDFs.")
+    parser = argparse.ArgumentParser(description="Compile resume master & profile YAMLs into PDFs.")
     parser.add_argument("--profile", help="Compile a single profile from data/profiles/<name>.yaml")
-    parser.add_argument("--legacy", action="store_true", help="Compile legacy data/resume.yaml into out/resume.pdf")
     args = parser.parse_args()
 
-    if args.legacy:
-        generate_pdf(profile_name=None, output_name="resume")
-    elif args.profile:
+    if args.profile:
         generate_pdf(profile_name=args.profile, output_name=args.profile)
     else:
         generate_all_profiles()

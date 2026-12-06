@@ -56,7 +56,7 @@ Assess:
 - **First 7-Second Scan**: Does the visual hierarchy immediately draw the eye to the strongest achievements (top companies, high GPA, stand-out metrics)?
 - **Whitespace & Density**: Is the layout balanced? Does it cleanly fill exactly one page without underfilling or spilling onto page 2? Verify `pdfinfo out/resume.pdf | grep Pages` reports `1`, and render a PNG preview (`pdftoppm -png -r 150 out/resume.pdf ...`) when iterating on layout to catch 1–3 word orphan line wraps.
 - **Clickable Links & Interactivity**:
-  - Verify every hyperlink configured in [resume.yaml](file:///home/aditya/projects/resume-ci-automation/data/resume.yaml) and rendered via [resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2):
+  - Verify every hyperlink configured in [master.yaml](file:///home/aditya/projects/resume-ci-automation/data/master.yaml) / `data/profiles/*.yaml` and rendered via [resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2):
     - Email (`mailto:`)
     - LinkedIn (`https://linkedin.com/...`)
     - GitHub profile (`https://github.com/...`)
@@ -110,4 +110,4 @@ When executing `/resume-review`, provide the report structured as follows:
 - **Overall Score**: `X.X / 10` (mapped from total percentage) with a 1–2 sentence justification.
 - **Recruiter Verdict**: **Yes / Borderline / No** with a clear rationale.
 - **Top 3 Strengths**: Core competitive advantages of the resume.
-- **Top 3 Actionable Fixes**: Exact, high-impact edits with file and line references to [data/resume.yaml](file:///home/aditya/projects/resume-ci-automation/data/resume.yaml) or [templates/resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2).
+- **Top 3 Actionable Fixes**: Exact, high-impact edits with file and line references to [data/master.yaml](file:///home/aditya/projects/resume-ci-automation/data/master.yaml), `data/profiles/*.yaml`, or [templates/resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2).

@@ -1,6 +1,6 @@
 ---
 name: resume-automation
-description: Workflow and instructions for compiling the resume PDF, editing resume data in data/resume.yaml, and updating the LaTeX template in templates/resume_template.tex.j2.
+description: Workflow and instructions for compiling resume PDFs, editing master/profile data in data/master.yaml and data/profiles/, and updating templates/resume_template.tex.j2.
 ---
 
 # Resume Automation Skill
@@ -8,9 +8,10 @@ description: Workflow and instructions for compiling the resume PDF, editing res
 ## Core Overview
 This repository manages a resume as code. The resume content is separated from visual layout and formatting.
 
-- **Data File**: [resume.yaml](file:///home/aditya/projects/resume-ci-automation/data/resume.yaml)
+- **Master Data File**: [master.yaml](file:///home/aditya/projects/resume-ci-automation/data/master.yaml)
+- **Role Profiles**: `data/profiles/*.yaml` (`swe`, `devops`, `systems`, `ai`, `cv`)
 - **Template File**: [resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2)
-- **Output PDF**: `out/resume.pdf`
+- **Output PDFs**: `out/<profile>.pdf` (`out/resume.pdf` mirrored from `swe`)
 
 ## Key Operations
 
@@ -19,7 +20,7 @@ To compile the resume into a PDF, run:
 ```bash
 docker compose up --build
 ```
-This renders `data/resume.yaml` using `templates/resume_template.tex.j2` inside a Docker container and writes `out/resume.pdf`.
+This renders `data/master.yaml` + `data/profiles/*.yaml` using `templates/resume_template.tex.j2` inside a Docker container and writes `out/<profile>.pdf` (plus `out/resume.pdf` from `swe`).
 
 If Docker is unavailable (or in offline environments with `pdflatex` installed locally), run:
 ```bash
@@ -27,7 +28,7 @@ uv run --offline python -m resume_ci_automation
 ```
 
 ### 2. Updating Resume Content
-Edit [data/resume.yaml](file:///home/aditya/projects/resume-ci-automation/data/resume.yaml) to modify entries for work experience, skills, education, projects, or contact info.
+Edit [data/master.yaml](file:///home/aditya/projects/resume-ci-automation/data/master.yaml) for shared facts/superset entries, and `data/profiles/<role>.yaml` for role-specific tailoring.
 
 > [!IMPORTANT]
 > **YAML & LaTeX Formatting Rules**:
@@ -36,9 +37,3 @@ Edit [data/resume.yaml](file:///home/aditya/projects/resume-ci-automation/data/r
 
 ### 3. Modifying Layout or Formatting
 Edit [templates/resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2) to modify LaTeX layout, margins, typography, or styling.
-
-### 4. Local Watch Mode
-For local development with auto-compilation on file changes:
-```bash
-uv run python -m resume_ci_automation.watch_resume
-```

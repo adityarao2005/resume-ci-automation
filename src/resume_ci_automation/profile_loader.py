@@ -9,7 +9,6 @@ import yaml
 DATA_DIR = Path("data")
 MASTER_PATH = DATA_DIR / "master.yaml"
 PROFILES_DIR = DATA_DIR / "profiles"
-LEGACY_RESUME_PATH = DATA_DIR / "resume.yaml"
 
 
 def _load_yaml(path: Path) -> dict[str, Any]:
@@ -51,11 +50,8 @@ def list_profiles(profiles_dir: Path = PROFILES_DIR) -> list[str]:
     return sorted(p.stem for p in profiles_dir.glob("*.yaml"))
 
 
-def load_resume_data(profile_name: str | None = None) -> dict[str, Any]:
-    """Load merged resume data for a profile, or fall back to data/resume.yaml."""
-    if profile_name is None:
-        return _load_yaml(LEGACY_RESUME_PATH)
-
+def load_resume_data(profile_name: str = "swe") -> dict[str, Any]:
+    """Load merged resume data for a role profile from data/master.yaml + data/profiles/<name>.yaml."""
     profile_path = PROFILES_DIR / f"{profile_name}.yaml"
     if not MASTER_PATH.exists():
         return _load_yaml(profile_path)

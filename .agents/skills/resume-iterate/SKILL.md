@@ -13,7 +13,7 @@ This skill defines the end-to-end iterative process for transforming raw experie
 ## Step-by-Step Process
 
 ### 1. Baseline Audit
-1. Read [data/resume.yaml](file:///home/aditya/projects/resume-ci-automation/data/resume.yaml) and [templates/resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2).
+1. Read [data/master.yaml](file:///home/aditya/projects/resume-ci-automation/data/master.yaml), the target profile in `data/profiles/`, and [templates/resume_template.tex.j2](file:///home/aditya/projects/resume-ci-automation/templates/resume_template.tex.j2).
 2. Inspect the current [out/resume.pdf](file:///home/aditya/projects/resume-ci-automation/out/resume.pdf) for page count, text extraction, and visual layout:
    ```bash
    pdfinfo out/resume.pdf | grep Pages
@@ -30,7 +30,7 @@ This skill defines the end-to-end iterative process for transforming raw experie
 ### 3. De-jargonize for External Recruiters
 1. Replace company-internal acronyms, legacy tool names, or internal process terms (e.g., internal VCS, test-harness acronyms, support-tier codes) with universal engineering terms (`VCS`, `integration tests`, `localization pipeline`, `support platform`).
 2. Use restrained bolding: bold quantified outcomes and 1–2 primary architectural anchors per bullet so metrics stand out visually.
-3. Ensure `data/resume.yaml` follows the YAML/LaTeX rules in [resume-automation](../resume-automation/SKILL.md) (quote strings containing `: `, avoid Markdown backticks).
+3. Ensure `data/master.yaml` and `data/profiles/*.yaml` follow the YAML/LaTeX rules in [resume-automation](../resume-automation/SKILL.md) (quote strings containing `: `, avoid Markdown backticks).
 
 ### 4. Optimize One-Page Fit & Line Economy
 1. **Fix orphan wraps first**: Tighten phrasing on bullets, coursework, or skill lists that spill 1–3 words onto an extra line before touching layout parameters.
