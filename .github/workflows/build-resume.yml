@@ -24,11 +24,11 @@ jobs:
     - name: List output files
       run: ls -la out/
     
-    - name: Upload resume PDF as artifact
+    - name: Upload resume PDFs as artifact
       uses: actions/upload-artifact@v4
       with:
-        name: resume.pdf
-        path: out/resume.pdf
+        name: resume-pdfs
+        path: out/*.pdf
         retention-days: 90
         
     - name: Publish resume PDF to separate repo
@@ -47,13 +47,13 @@ jobs:
 
         git checkout "${BRANCH_NAME}" || git checkout -b "${BRANCH_NAME}"
 
-        cp ../out/resume.pdf .
+        cp ../out/*.pdf .
 
-        if git diff --quiet resume.pdf; then
-          echo "No changes to resume.pdf; skipping commit."
+        if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard '*.pdf')" ]; then
+          echo "No changes to resume PDFs; skipping commit."
           exit 0
         fi
 
-        git add resume.pdf
-        git commit -m "Update resume.pdf from ${GIT_SHA}"
+        git add *.pdf
+        git commit -m "Update resume PDFs from ${GIT_SHA}"
         git push origin "${BRANCH_NAME}"

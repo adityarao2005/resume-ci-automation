@@ -10,13 +10,13 @@ experiences:
     end_date: Aug 2026
     location: Markham, ON
     details:
-      - Containerized & rearchitected legacy patch publishing into **Jakarta EE** microservices with **Kafka** worker nodes, **PostgreSQL**, and **Docker** (**Java 21**), cutting release publish time from **1 full day to <10 mins**.
-      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, **PostgreSQL**, **Docker Compose**) automating build triggers and failure triage across agent workers, **saving ~4 hrs per failure**.
-      - Automated cross-platform (**Linux/Windows**) GUI regression suites (**saving 24 hrs/release**) and isolated integration-test container images to prevent cross-team CI breakages.
-      - Migrated a 20-year **Rails/MySQL** ops monolith in **3 weeks to GA** into containerized **Spring Boot 4**, **Next.js**, **PostgreSQL**, and **OIDC** for **400+ devs**, eliminating stale state sync bugs.
-      - Built a **Quarkus (GraalVM native)** & **PostgreSQL** workload dashboard with scheduled org sync in **Docker** for **400+ devs**, saving managers **~1 hr/week**; resolved **OpenShift/Infinispan** session caching issues.
-      - Optimized **SQL** queries in a localization pipeline (**10 mins to <5s**), automated VCS upload scripts, modernized Java builds (**Maven/Jakarta EE**), and **trained a 7-person** operations handoff team.
-      - Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs** across build/install tooling (`installUtility` versionless features) and **z/OS IPv4/IPv6** & **Jakarta Security** fixes.
+      - Containerized and rearchitected legacy patch publishing into **Jakarta EE** microservices with **Kafka** worker nodes, PostgreSQL, and Docker (Java 21), cutting publish time from **1 full day to <10 mins**.
+      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, PostgreSQL, Docker Compose) automating build triggers and failure triage across agent workers, **saving ~4 hrs per failure**.
+      - Automated cross-platform (Linux/Windows) GUI regression suites (**saving 24 hrs/release**) and isolated integration-test container images to prevent cross-team CI breakages.
+      - Migrated a 20-year **Rails/MySQL** ops monolith in **3 weeks to GA** into containerized **Spring Boot 4**, Next.js, PostgreSQL, and OIDC for **400+ devs**, eliminating stale state sync bugs.
+      - Built a **Quarkus (GraalVM native)** & PostgreSQL workload dashboard with scheduled org sync in Docker for **400+ devs**, **saving managers ~1 hr/week**; resolved OpenShift/Infinispan session caching issues.
+      - Optimized **SQL** queries in a localization pipeline (**10 mins to <5s**), automated VCS upload scripts, modernized Java builds (Maven/Jakarta EE), and **trained a 7-person** operations handoff team.
+      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs** across build/install tooling (versionless installUtility support) and z/OS IPv4/IPv6 & Jakarta Security fixes."
   - title: Teaching Assistant - Digital Systems
     company: McMaster University
     start_date: Sep 2026
@@ -31,8 +31,8 @@ experiences:
     end_date: Aug 2024
     location: Hamilton, ON
     details:
-      - Deployed load-balanced **gRPC** Whisper transcription services with browser audio streaming and Firebase live sync.
-      - Implemented **FFmpeg** audio preprocessing pipelines on **Linux** for real-time doctor–patient transcription.
+      - Deployed load-balanced **gRPC Whisper** transcription services with browser audio streaming and Firebase live sync.
+      - Implemented **FFmpeg** audio preprocessing pipelines on Linux for real-time doctor–patient transcription.
 
 projects:
   - title: BYoAI Deployment Platform
@@ -41,9 +41,9 @@ projects:
     links:
       github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
     details:
-      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and TypeScript/Bun orchestration service.
       - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
-      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
+      - Built a React 19 web UI and Go TUI with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
     skills:
       - Docker
       - Go

@@ -213,3 +213,6 @@ out/
 /resume.out
 /resume.pdf
 /resume.tex
+/resume.fls
+/resume.fdb_latexmk
+/resume.synctex.gz

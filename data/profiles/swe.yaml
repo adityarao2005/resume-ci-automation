@@ -12,9 +12,9 @@ projects:
     links:
       github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
     details:
-      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and TypeScript/Bun orchestration service.
       - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
-      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
+      - Built a React 19 web UI and Go TUI with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
     skills:
       - Go
       - TypeScript

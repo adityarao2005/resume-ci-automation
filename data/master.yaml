@@ -24,13 +24,13 @@ experiences:
     end_date: Aug 2026
     location: Markham, ON
     details:
-      - Rearchitected legacy patch publishing from WAS 9/DB2 into **Jakarta EE 11** & **MicroProfile** microservices with **Kafka** worker nodes, **PostgreSQL**, and **React/Docker**, cutting publish time from **1 full day to <10 mins**.
-      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, **PostgreSQL**, **Docker**) orchestrating multi-agent workers to analyze build logs and source code, **saving ~4 hrs per failure**.
-      - Migrated a 20-year **Rails/MySQL** ticketing monolith in **3 weeks to GA** into **Spring Boot 4**, **Next.js**, **PostgreSQL**, and **OIDC** (**Docker**) with E2E tests for **400+ devs**, eliminating sync bugs for a **Salesforce** support-platform rollout.
-      - Optimized core **SQL** queries in a localization-pipeline service, cutting latency from **10 mins to <5s**; modernized to **Jakarta EE**, **Next.js**, and **Docker**, automated VCS change-upload workflows, and **trained a 7-person** handoff team.
-      - Built a **Quarkus (GraalVM native)**, **Next.js**, and **PostgreSQL** workload-allocation dashboard with OIDC and scheduled org sync for **400+ devs**, replacing spreadsheets and **saving managers ~1 hr/week**.
-      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs**: built versionless installUtility support, rewrote install integration tests in **JUnit**, and uncovered **Jakarta EE 11 Security** & **z/OS IPv4/IPv6** defects."
-      - Automated cross-platform (**Linux/Windows**) WebSphere GUI regression tests (**saving 24 hrs/release**) and modernized engineering reporting (**Maven, Thymeleaf, JAXB, Jakarta EE**), retiring 4 legacy reports.
+      - Rearchitected legacy patch publishing from WAS 9/DB2 into **Jakarta EE 11** microservices with **Kafka** worker nodes, PostgreSQL, and React/Docker, cutting publish time from **1 full day to <10 mins**.
+      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, PostgreSQL, Docker) orchestrating multi-agent workers to analyze build logs and source code, **saving ~4 hrs per failure**.
+      - Migrated a 20-year **Rails/MySQL** ticketing monolith in **3 weeks to GA** into **Spring Boot 4**, Next.js, PostgreSQL, and OIDC (Docker) with E2E tests for **400+ devs**, eliminating sync bugs for a Salesforce support-platform rollout.
+      - Optimized core **SQL** queries in a localization-pipeline service, cutting latency from **10 mins to <5s**; modernized to Jakarta EE, Next.js, and Docker, automated VCS change-upload workflows, and **trained a 7-person** handoff team.
+      - Built a **Quarkus (GraalVM native)**, Next.js, and PostgreSQL workload-allocation dashboard with OIDC and scheduled org sync for **400+ devs**, replacing spreadsheets and **saving managers ~1 hr/week**.
+      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs**: built versionless installUtility support, rewrote install integration tests in JUnit, and uncovered Jakarta EE 11 Security & z/OS IPv4/IPv6 defects."
+      - Automated cross-platform (Linux/Windows) WebSphere GUI regression tests (**saving 24 hrs/release**) and modernized engineering reporting (Maven, Thymeleaf, JAXB, Jakarta EE), **retiring 4 legacy reports**.
     work_log: |
       - [May 2025] Onboarded, setup OpenLiberty & WebSphere Liberty codebases, onboarded onto L3 Tools team and Install/Profiles/Sessions team
       - [May 2025] Onboarded onto the L3 Developer Customer Support ticketing tool and the L3 Report tools for WebSphere org.
@@ -69,8 +69,8 @@ experiences:
     end_date: Aug 2024
     location: Hamilton, ON
     details:
-      - Built real-time doctor–patient transcription using browser audio streaming and load-balanced gRPC Whisper services.
-      - Implemented FFmpeg audio preprocessing and Firebase synchronization to display live transcript updates.
+      - Built real-time doctor–patient transcription using browser audio streaming and load-balanced **gRPC Whisper** services.
+      - Implemented **FFmpeg** audio preprocessing and Firebase synchronization to display live transcript updates.
 projects:
   - title: BYoAI Deployment Platform
     start_date: May 2026

@@ -1,6 +1,7 @@
 import os
 import shutil
 import subprocess
+import tempfile
 from pathlib import Path
 import sys
 
@@ -22,35 +23,38 @@ else:
 def generate_pdf(profile_name: str | None = None, output_name: str | None = None) -> Path:
     output = generate_latex_resume(profile_name)
 
-    with open("resume.tex", "w", encoding="utf-8") as f:
-        f.write(output)
-
-    # Run pdflatex twice if needed? Single pass suffices for this template, keep fast & consistent.
-    result = subprocess.run(
-        ["pdflatex", "-interaction=nonstopmode", "resume.tex"],
-        capture_output=True,
-        text=True,
-    )
-
-    if result.returncode != 0:
-        print(f"LaTeX compilation failed for {profile_name or 'resume'}:")
-        print(result.stdout)
-        print(result.stderr)
-        raise SystemExit(1)
-
     out_dir = Path("out")
     out_dir.mkdir(exist_ok=True)
 
     target_stem = output_name or profile_name or "resume"
     target_path = out_dir / f"{target_stem}.pdf"
 
-    if Path("resume.pdf").exists():
-        shutil.copy2("resume.pdf", target_path)
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmp_path = Path(tmpdir)
+        tex_file = tmp_path / "resume.tex"
+        tex_file.write_text(output, encoding="utf-8")
+
+        result = subprocess.run(
+            ["pdflatex", "-interaction=nonstopmode", "resume.tex"],
+            cwd=tmp_path,
+            capture_output=True,
+            text=True,
+        )
+
+        if result.returncode != 0:
+            print(f"LaTeX compilation failed for {profile_name or 'resume'}:")
+            print(result.stdout)
+            print(result.stderr)
+            raise SystemExit(1)
+
+        built_pdf = tmp_path / "resume.pdf"
+        if not built_pdf.exists():
+            print("Error: resume.pdf was not created")
+            raise SystemExit(1)
+
+        shutil.copy2(built_pdf, target_path)
         print(f"Resume generated: {os.path.abspath(target_path)}")
         return target_path
-
-    print("Error: resume.pdf was not created")
-    raise SystemExit(1)
 
 
 def generate_all_profiles(default_profile: str = "swe") -> list[Path]:

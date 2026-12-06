@@ -10,19 +10,19 @@ experiences:
     end_date: Aug 2026
     location: Markham, ON
     details:
-      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, **PostgreSQL**, **Docker Compose**) orchestrating multi-agent workers to analyze build logs and runtime source code, **saving ~4 hrs per failure**.
-      - Rearchitected patch publishing into **Jakarta EE 11** & **MicroProfile** microservices with **Kafka** worker nodes, **PostgreSQL**, and **React/Docker**, cutting publish time from **1 full day to <10 mins**.
-      - Migrated a 20-year **Rails/MySQL** ticketing monolith in **3 weeks to GA** into **Spring Boot 4**, **Next.js**, **PostgreSQL**, and **OIDC** (**Docker**) with E2E tests for **400+ devs** for a **Salesforce** platform rollout.
-      - Optimized core **SQL** queries in a localization-pipeline service (**10 mins to <5s**), modernized to **Jakarta EE**, **Next.js**, and **Docker**, and **trained a 7-person** handoff team.
-      - Built a **Quarkus (GraalVM native)**, **Next.js**, and **PostgreSQL** workload dashboard for **400+ devs**, saving managers **~1 hr/week**; automated GUI regression suites (**saving 24 hrs/release**).
-      - Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs** across install tooling, **JUnit** tests, and **Jakarta Security** / **z/OS** fixes.
+      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, PostgreSQL, Docker Compose) orchestrating multi-agent workers to analyze build logs and runtime source code, **saving ~4 hrs per failure**.
+      - Rearchitected patch publishing into **Jakarta EE 11** microservices with **Kafka** worker nodes, PostgreSQL, and React/Docker, cutting publish time from **1 full day to <10 mins**.
+      - Migrated a 20-year **Rails/MySQL** ticketing monolith in **3 weeks to GA** into **Spring Boot 4**, Next.js, PostgreSQL, and OIDC (Docker) with E2E tests for **400+ devs** for a Salesforce platform rollout.
+      - Optimized core **SQL** queries in a localization-pipeline service (**10 mins to <5s**), modernized to Jakarta EE, Next.js, and Docker, and **trained a 7-person** handoff team.
+      - Built a **Quarkus (GraalVM native)**, Next.js, and PostgreSQL workload dashboard for **400+ devs**, **saving managers ~1 hr/week**; automated GUI regression suites (**saving 24 hrs/release**).
+      - Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs** across install tooling, JUnit, and z/OS/Security fixes.
   - title: Full Stack Developer Intern
     company: Medium AI
     start_date: May 2024
     end_date: Aug 2024
     location: Hamilton, ON
     details:
-      - Built real-time doctor-patient transcription using browser audio streaming and load-balanced **gRPC** **OpenAI Whisper** services.
+      - Built real-time doctor–patient transcription via browser audio streaming and **gRPC OpenAI Whisper** services.
       - Implemented **FFmpeg** audio preprocessing and Firebase synchronization to display live transcript updates.
   - title: Teaching Assistant - Digital Systems
     company: McMaster University
@@ -40,9 +40,9 @@ projects:
     links:
       github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
     details:
-      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and TypeScript/Bun orchestration service.
       - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
-      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
+      - Built a React 19 web UI and Go TUI with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
     skills:
       - Go
       - TypeScript

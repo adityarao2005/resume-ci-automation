@@ -10,12 +10,13 @@ experiences:
     end_date: Aug 2026
     location: Markham, ON
     details:
-      - Rearchitected patch publishing into **Jakarta EE 11** & **MicroProfile** distributed services with **Kafka** worker nodes and **PostgreSQL**, cutting publish time from **1 full day to <10 mins**.
-      - Optimized core **SQL** queries in a localization-pipeline service, cutting processing latency from **10 mins to <5s**; modernized to **Jakarta EE**, **Docker**, and automated VCS uploads.
-      - Built a **Quarkus (GraalVM/Mandrel native)** & **PostgreSQL** workload service with OIDC and scheduled org sync for **400+ devs**, saving managers **~1 hr/week**.
-      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, **PostgreSQL**, **Docker**) analyzing build logs and runtime source code, **saving ~4 hrs per failure**.
-      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs**: implemented versionless installUtility support, rewrote install tests in **JUnit**, and uncovered **z/OS IPv4/IPv6** & **Jakarta EE 11 Security** defects."
-      - Migrated a 20-year **Rails/MySQL** monolith in **3 weeks to GA** into **Spring Boot 4**, **Next.js**, **PostgreSQL**, and **OIDC** for **400+ devs**; resolved **Infinispan/OpenShift** distributed session caching issues.
+      - Rearchitected patch publishing into **Jakarta EE 11** distributed services with **Kafka** worker nodes and PostgreSQL, cutting publish time from **1 full day to <10 mins**.
+      - Optimized core **SQL** queries in a localization-pipeline service, cutting processing latency from **10 mins to <5s**; modernized to Jakarta EE, Docker, and automated VCS uploads.
+      - Built a **Quarkus (GraalVM native)** & PostgreSQL workload service with OIDC and scheduled org sync for **400+ devs**, **saving managers ~1 hr/week**.
+      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, PostgreSQL, Docker) analyzing build logs and runtime source code, **saving ~4 hrs per failure**.
+      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs**: implemented versionless installUtility support, rewrote install tests in JUnit, and uncovered z/OS IPv4/IPv6 & Jakarta EE 11 Security defects."
+      - Migrated a 20-year **Rails/MySQL** monolith in **3 weeks to GA** into **Spring Boot 4**, Next.js, PostgreSQL, and OIDC for **400+ devs**; resolved Infinispan/OpenShift distributed session caching issues.
+      - Automated cross-platform (Linux/Windows) WebSphere GUI regression tests (**saving 24 hrs/release**) and modernized engineering reporting (Maven, Thymeleaf, JAXB, Jakarta EE), **retiring 4 legacy reports**.
   - title: Teaching Assistant - Digital Systems
     company: McMaster University
     start_date: Sep 2026
@@ -55,9 +56,9 @@ projects:
     links:
       github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
     details:
-      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and TypeScript/Bun orchestration service.
       - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
-      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
+      - Built a React 19 web UI and Go TUI with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
     skills:
       - Go
       - Docker
