@@ -1,0 +1,82 @@
+profile:
+  name: systems
+  target_role: Systems / Infrastructure / Low-Level Software Engineering
+  one_page: true
+
+experiences:
+  - title: Software Developer Intern, WebSphere Application Server
+    company: IBM
+    start_date: May 2025
+    end_date: Aug 2026
+    location: Markham, ON
+    details:
+      - Rearchitected patch publishing into **Jakarta EE 11** & **MicroProfile** distributed services with **Kafka** worker nodes and **PostgreSQL**, cutting publish time from **1 full day to <10 mins**.
+      - Optimized core **SQL** queries in a localization-pipeline service, cutting processing latency from **10 mins to <5s**; modernized to **Jakarta EE**, **Docker**, and automated VCS uploads.
+      - Built a **Quarkus (GraalVM/Mandrel native)** & **PostgreSQL** workload service with OIDC and scheduled org sync for **400+ devs**, saving managers **~1 hr/week**.
+      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, **PostgreSQL**, **Docker**) analyzing build logs and runtime source code, **saving ~4 hrs per failure**.
+      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs**: implemented versionless installUtility support, rewrote install tests in **JUnit**, and uncovered **z/OS IPv4/IPv6** & **Jakarta EE 11 Security** defects."
+      - Migrated a 20-year **Rails/MySQL** monolith in **3 weeks to GA** into **Spring Boot 4**, **Next.js**, **PostgreSQL**, and **OIDC** for **400+ devs**; resolved **Infinispan/OpenShift** distributed session caching issues.
+  - title: Teaching Assistant - Digital Systems
+    company: McMaster University
+    start_date: Sep 2026
+    end_date: Dec 2026
+    location: Hamilton, ON
+    details:
+      - Led digital systems labs for 50+ students, graded prelabs and demos, and supported **Verilog** design and **FPGA** debugging.
+      - Validated and improved lab guides covering **embedded C** on **NIOS II** for **DRAM** read/write testing on DE1-SoC FPGAs.
+  - title: Full Stack Developer Intern
+    company: Medium AI
+    start_date: May 2024
+    end_date: Aug 2024
+    location: Hamilton, ON
+    details:
+      - Built real-time doctor–patient transcription using browser audio streaming and load-balanced **gRPC** Whisper services.
+      - Implemented **FFmpeg** audio preprocessing and Firebase synchronization to display live transcript updates.
+
+projects:
+  - title: WebCraft
+    start_date: Apr 2025
+    end_date: Sept 2025
+    links:
+      github: https://github.com/adityarao2005/WebCraft
+    details:
+      - Authored a **C++23** async runtime with timers, task scheduling, and high-performance file/socket (**TCP/UDP**) I/O.
+      - Sustained **160K req/s** on synthetic **wrk** HTTP benchmarks via an **io_uring** event loop on Linux.
+      - Automated CI using **gtest (130+ tests)**, **GitHub Actions CI/CD** (Linux, Windows, macOS).
+    skills:
+      - C++
+      - io_uring
+      - CMake
+      - Asynchronous Programming
+      - GitHub Actions
+  - title: BYoAI Deployment Platform
+    start_date: May 2026
+    end_date: Present
+    links:
+      github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
+    details:
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
+      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
+    skills:
+      - Go
+      - Docker
+      - RPC
+      - Kafka
+      - OpenTelemetry
+
+skills:
+  languages:
+    - C++
+    - C
+    - Golang
+    - Java
+    - Python
+    - JavaScript/TypeScript
+    - SQL
+    - Verilog
+    - C#
+  libraries: []
+  hobbies: []
+
+certifications: []

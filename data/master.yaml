@@ -1,0 +1,238 @@
+name: Aditya Rao
+email: raoa32@mcmaster.ca
+phone: 647-978-3730
+linkedin: in/aditya-g-rao
+github: adityarao2005
+website: https://adirao.ca
+education:
+  - degree: B.Eng in Software Engineering (CO-OP)
+    institution: McMaster University
+    location: Hamilton, ON
+    graduation_date: Apr 2028
+    start_date: Sep 2023
+    end_date: Apr 2028 (Expected)
+    gpa: "**3.99/4.00 CGPA** - Dean's Honour List"
+    courses:
+      - Data Structures & Algorithms
+      - Concurrent Systems
+      - Large System Design
+      - Computer Architecture
+experiences:
+  - title: Software Developer Intern, WebSphere Application Server
+    company: IBM
+    start_date: May 2025
+    end_date: Aug 2026
+    location: Markham, ON
+    details:
+      - Rearchitected legacy patch publishing from WAS 9/DB2 into **Jakarta EE 11** & **MicroProfile** microservices with **Kafka** worker nodes, **PostgreSQL**, and **React/Docker**, cutting publish time from **1 full day to <10 mins**.
+      - Built a **Kafka**-queued AI build-diagnosis platform (**OpenLiberty MCP**, **PostgreSQL**, **Docker**) orchestrating multi-agent workers to analyze build logs and source code, **saving ~4 hrs per failure**.
+      - Migrated a 20-year **Rails/MySQL** ticketing monolith in **3 weeks to GA** into **Spring Boot 4**, **Next.js**, **PostgreSQL**, and **OIDC** (**Docker**) with E2E tests for **400+ devs**, eliminating sync bugs for a **Salesforce** support-platform rollout.
+      - Optimized core **SQL** queries in a localization-pipeline service, cutting latency from **10 mins to <5s**; modernized to **Jakarta EE**, **Next.js**, and **Docker**, automated VCS change-upload workflows, and **trained a 7-person** handoff team.
+      - Built a **Quarkus (GraalVM native)**, **Next.js**, and **PostgreSQL** workload-allocation dashboard with OIDC and scheduled org sync for **400+ devs**, replacing spreadsheets and **saving managers ~1 hr/week**.
+      - "Landed **27 OpenLiberty OSS PRs** and **100+ internal PRs**: built versionless installUtility support, rewrote install integration tests in **JUnit**, and uncovered **Jakarta EE 11 Security** & **z/OS IPv4/IPv6** defects."
+      - Automated cross-platform (**Linux/Windows**) WebSphere GUI regression tests (**saving 24 hrs/release**) and modernized engineering reporting (**Maven, Thymeleaf, JAXB, Jakarta EE**), retiring 4 legacy reports.
+    work_log: |
+      - [May 2025] Onboarded, setup OpenLiberty & WebSphere Liberty codebases, onboarded onto L3 Tools team and Install/Profiles/Sessions team
+      - [May 2025] Onboarded onto the L3 Developer Customer Support ticketing tool and the L3 Report tools for WebSphere org.
+      - [June 2025] Onboarded onto the Install/Sessions/Profiles WebSphere team, solving basic build breaks
+      - [July 2025] Onboarded into L3 tWAS Translation Tool for detecting translation files which were changed in CMVC, and created automation scripts for deployment
+      - [July 2025] Began working on making tWAS install FATs more simplified and easier to develop, work with and test by using simple JUnit 4 tests
+      - [Aug 2025] Identified bottleneck in tWAS Translation Tool core data processing and reduced time from 10 mins of processing time to <5s by optimizing SQL query
+      - [Sept 2025] Modernized tWAS translation tool to use jakarta apis, JAX-RS, CDI, etc and modern nextjs frontend & containerized deployment with java 21 runtime instead of javaee servlets and CRA based react app + on-prem WAR deployment
+      - [Oct 2025] Integrated automated translation file change detection and implemented core upload logic from scratch.
+      - [Oct 2025] Modernized thin client around Salesforce CSP (Cognitive Support Platform) to use jakarta apis, JAX-RS, CDI, etc and modern nextjs frontend & containerized deployment with java 21 runtime instead of javaee servlets and CRA based react app + on-prem WAR deployment
+      - [Nov 2025] Modernized L3 Support and development report tool generation to use thymeleaf templates instead of XSL and manual printwriter html tag creation, JAXB instead of eclipse emf and osgi api, mavenized project instead of ant + eclipse based builds, with java 17 runtime. Also updated web view on openliberty to use jakartaee apis and added a jsf based tracker to analyze who is using these reports, and got rid of 4 unused legacy reports.
+      - [Dec 2025] Started working on some build breaks (featureUtility and installUtility) for OpenLiberty and WebSphere Liberty for Install/Sessions/Profiles (found bug on z/OS in sessions FAT regarding IPv4 and IPv6 on z/OS and reported to kernel team for fix).
+      - [Jan 2026] Migrated 20+ year old Rails/MySQL ticketing monolith into Spring Boot 4 + Next.js + PostgreSQL + Auth.js/OIDC + Docker in 3 weeks to GA for 400+ developers with unit, integration, and full-lifecycle E2E tests.
+      - [Feb 2026] Built workflow distribution dashboard in Quarkus (GraalVM/Mandrel native, Java 21), Next.js, PostgreSQL, OIDC, replacing spreadsheets and saving managers ~1 hr/week across 400+ developers.
+      - [Feb 2026] Solved customer case regarding session persistence on Liberty and Keycloak on OCP using Infinispan and RH Data Grid.
+      - [March 2026] Lift-and-shifted iFix/patch publishing tool from WAS 9/Windows/DB2 to OpenLiberty (Java 17) and reskinned UI with Carbon UI.
+      - [April 2026] Built MoRE feature for tWAS fixpack upgrade/downgrade configuration across Jakarta MQRA and shared thread pools; built v1 IBM Bob + OpenLiberty MCP AI build-break diagnosis prototype.
+      - [May 2026] Implemented versionless features in OpenLiberty installUtility; uncovered Jakarta EE 11 Security / HAM authentication bugs.
+      - [June 2026] Handed off localization tool to build team and trained 7 engineers; isolated installUtility FATs to a dedicated OpenLiberty build image.
+      - [July 2026] Completed Salesforce CSP migration and v2 AI build-diagnosis WebUI with Kafka-queued multi-agent workers, PostgreSQL, and Docker Compose.
+      - [July-Aug 2026] Full microservice modernization of iFix/patch publishing to OpenLiberty Jakarta EE 11, MicroProfile 7.1 Reactive Messaging (Kafka), Jakarta Data/JPA, PostgreSQL, React/Vite, Docker (Java 21), cutting full-day publishing to <10 mins.
+      - [Aug 2026] Automated WebSphere ND Profiles GUI regression tests on Linux and Windows via RPA scripts, saving 24 hours per release.
+  - title: Teaching Assistant - Digital Systems
+    company: McMaster University
+    start_date: Sep 2026
+    end_date: Dec 2026
+    location: Hamilton, ON
+    details:
+      - Led digital systems labs for 50+ students, graded prelabs and demos, and supported Verilog design and FPGA debugging.
+      - Validated and improved lab guides covering embedded C on NIOS II for DRAM read/write testing on DE1-SoC FPGAs.
+  - title: Full Stack Developer Intern
+    company: Medium AI
+    links:
+      link: https://theforge.mcmaster.ca/startups/medium-ai/
+    start_date: May 2024
+    end_date: Aug 2024
+    location: Hamilton, ON
+    details:
+      - Built real-time doctor–patient transcription using browser audio streaming and load-balanced gRPC Whisper services.
+      - Implemented FFmpeg audio preprocessing and Firebase synchronization to display live transcript updates.
+projects:
+  - title: BYoAI Deployment Platform
+    start_date: May 2026
+    end_date: Present
+    links:
+      github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
+    details:
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
+      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
+    skills:
+      - Go
+      - TypeScript
+      - Docker
+      - MCP
+      - OpenTelemetry
+  - title: WebCraft
+    start_date: Apr 2025
+    end_date: Sept 2025
+    links:
+      github: https://github.com/adityarao2005/WebCraft
+    details:
+      - Authored a **C++23** async runtime with timers, task scheduling, and high-performance file/socket (**TCP/UDP**) I/O.
+      - Sustained **160K req/s** on synthetic **wrk** HTTP benchmarks via an **io_uring** event loop on Linux.
+      - Automated CI using **gtest (130+ tests)**, **GitHub Actions CI/CD** (Linux, Windows, macOS).
+    skills:
+      - C++
+      - CMake
+      - Vcpkg
+      - Asynchronous Programming
+      - GitHub Actions
+  - title: Resume Builder
+    start_date: Aug 2024
+    end_date: Feb 2025
+    links:
+      github: https://github.com/adityarao2005/resume-builder
+    details:
+      - Built an AI resume builder with **Next.js**, **Spring Boot**, and **FastAPI** for real-time editing and version control.
+      - Integrated **LangChain** to automate ATS keyword optimization, intelligent scoring, and template tailoring.
+    skills:
+      - Java
+      - Spring Boot
+      - Next.js
+      - TypeScript
+      - Python
+      - FastAPI
+      - LangChain
+      - Docker
+  - title: FashioNova
+    start_date: Oct 2024
+    end_date: Oct 2024
+    links:
+      github: https://github.com/robinrong1/intelligent-wardrobe/
+      website: https://devpost.com/software/fashionova
+    details:
+      - Developed a virtual wardrobe and AI fashion advisor in 36 hours at Hack the Valley 9 at UofT Scarborough.
+      - Created an OpenCV pipeline using Python Flask and Socket.io to fit virtual clothes onto users via live video feed.
+      - Leveraged Cloudflare AI to suggest outfits based on the occasion, promoting sustainable fashion consumption.
+    skills:
+      - TypeScript
+      - Next.js
+      - Python
+      - Socket.io
+      - OpenCV
+      - Cloudflare AI
+      - Flask
+  - title: QuakeGuard
+    start_date: Jan 2024
+    end_date: Jan 2024
+    links:
+      github: https://github.com/adityarao2005/deltahacksX
+      website: https://devpost.com/software/quakeguard
+    details:
+      - Developed an earthquake prediction tool using ML models showcased at DeltaHacks X and GDSC McMaster.
+      - Visualized global earthquake data and high-risk areas with Next.js, Python, Flask, Scikit-Learn, and TensorFlow.
+    skills:
+      - Next.js
+      - Flask
+      - TypeScript
+      - Python
+      - TensorFlow
+      - Keras
+      - Scikit-Learn
+      - Pandas
+extra_curriculars:
+  - position: Sys-Admin and Fullstack Developer Executive
+    organization: IEEE McMaster Student Branch
+    start_date: Nov 2024
+    end_date: Present
+    location: Hamilton, ON
+    details:
+      - Built an **RPi 3B+ Kubernetes cluster** with **CI/CD pipelines** handling 100 concurrent clients (**<50ms latency**).
+      - Developed the IEEE branch website using Next.js with GitHub Projects/Issues as an admin CMS.
+skills:
+  languages:
+    - Java
+    - JavaScript/TypeScript
+    - Python
+    - C#
+    - C++
+    - Golang
+    - SQL
+    - C
+    - Verilog
+  frameworks:
+    - Spring Boot
+    - Jakarta EE
+    - MicroProfile
+    - Quarkus
+    - Hibernate
+    - Express
+    - Next.js
+    - React
+    - FastAPI
+    - Flask
+    - gRPC
+  tools:
+    - AWS
+    - GCP
+    - Linux
+    - Git
+    - GitHub Actions
+    - Docker
+    - Kafka
+    - OpenShift
+    - Kubernetes
+    - Redis
+    - PostgreSQL
+  libraries:
+    - Pandas
+    - TensorFlow
+    - OpenCV
+    - Scikit-Learn
+    - Redux
+    - React
+    - Mongoose
+  hobbies:
+    - Sketching
+    - Painting
+    - Violin (Western and Carnatic)
+    - Badminton
+    - Swimming
+    - Chess
+certifications:
+  - name: Clean Code
+    issuer: Udemy
+    date: September 2025
+  - name: IBM Agile Explorer
+    issuer: IBM
+    date: September 2025
+  - name: The DevOps Essentials - The Handbook
+    issuer: Udemy
+    date: September 2025
+  - name: Introduction to Containers, Kubernetes, and OpenShift
+    issuer: IBM
+    date: August 2025
+  - name: Practical OpenShift for Developers - OpenShift 4
+    issuer: Udemy
+    date: August 2025
+  - name: "[NEW] Ultimate AWS Certified Cloud Practitioner CLF-C02 2025"
+    issuer: Udemy
+    date: February 2025
+  - name: "Docker & Kubernetes: The Practical Guide [2025 Edition]"
+    issuer: Udemy
+    date: January 2025

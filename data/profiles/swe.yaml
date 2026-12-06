@@ -1,0 +1,44 @@
+profile:
+  name: swe
+  target_role: General / Big-Tech Software Engineering
+  one_page: true
+
+# Inherits personal info, education, experiences, and extra_curriculars from master.yaml.
+# Selects the top 2 projects and omits CV-only sections to fit cleanly on 1 page.
+projects:
+  - title: BYoAI Deployment Platform
+    start_date: May 2026
+    end_date: Present
+    links:
+      github: https://github.com/adityarao2005/BYoAI-Deployment-Platform
+    details:
+      - Built an open-source platform deploying AI agents in sandboxed **Docker** containers via a **Go** daemon (**40 MB RSS**) and **TypeScript/Bun** orchestration service.
+      - Engineered pluggable **event routing** (Redis, RabbitMQ, Kafka) and a custom **MCP-over-RPC** transport tunneling tool servers across remote Docker hosts.
+      - Built a **React 19** web UI and **Go TUI** with **OAuth2 (PKCE)**, tool ACLs, and human-in-the-loop approval gates.
+    skills:
+      - Go
+      - TypeScript
+      - Docker
+      - MCP
+      - OpenTelemetry
+  - title: WebCraft
+    start_date: Apr 2025
+    end_date: Sept 2025
+    links:
+      github: https://github.com/adityarao2005/WebCraft
+    details:
+      - Authored a **C++23** async runtime with timers, task scheduling, and high-performance file/socket (**TCP/UDP**) I/O.
+      - Sustained **160K req/s** on synthetic **wrk** HTTP benchmarks via an **io_uring** event loop on Linux.
+      - Automated CI using **gtest (130+ tests)**, **GitHub Actions CI/CD** (Linux, Windows, macOS).
+    skills:
+      - C++
+      - CMake
+      - Vcpkg
+      - Asynchronous Programming
+      - GitHub Actions
+
+skills:
+  libraries: []
+  hobbies: []
+
+certifications: []

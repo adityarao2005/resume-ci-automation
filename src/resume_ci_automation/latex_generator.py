@@ -1,7 +1,8 @@
 
 import re
-import yaml
 from jinja2 import Environment, FileSystemLoader
+
+from .profile_loader import load_resume_data
 
 
 # Function to escape LaTeX special characters
@@ -29,17 +30,8 @@ def latex_escape(text):
     text = re.sub(r'\*\*(.*?)\*\*', r'\\textbf{\1}', text)
     return text
 
-def generate_latex_resume() -> str:
-    # Load YAML data
-    try:
-        with open("data/resume.yaml", "r") as file:
-            data = yaml.safe_load(file)
-    except yaml.YAMLError as e:
-        print(f"Error parsing YAML file: {e}")
-        exit(1)
-    except FileNotFoundError:
-        print("Error: data/resume.yaml not found")
-        exit(1)
+def generate_latex_resume(profile_name: str | None = None) -> str:
+    data = load_resume_data(profile_name)
 
     # Render template with custom delimiters to avoid conflicts with LaTeX
     env = Environment(

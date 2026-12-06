@@ -1,0 +1,6 @@
+profile:
+  name: cv
+  target_role: Full Curriculum Vitae (All Experience, Projects, Skills, Certifications)
+  one_page: false
+
+# Inherits all sections from data/master.yaml without truncation.
